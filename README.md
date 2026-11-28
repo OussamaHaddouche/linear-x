@@ -1,0 +1,2 @@
+# linearX
+personnal capstone project
