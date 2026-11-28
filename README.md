@@ -1,5 +1,6 @@
 # linearX
-personnal capstone project
+
+## Personnal capstone project
 
 Architecture target (might change) :
 - Front end: Next.js App Router with own component library.
